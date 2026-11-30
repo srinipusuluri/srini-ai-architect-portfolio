@@ -4,6 +4,9 @@
 
 # Srini Pusuluri
 
+<img width="1344" height="755" alt="image" src="https://github.com/user-attachments/assets/b05fa628-4ef0-4f08-8705-3c66d198dec8" />
+
+
 ### Salesforce & AI Architect · Agentic AI · RAG · MCP · Enterprise Transformation
 
 [![GitHub](https://img.shields.io/badge/GitHub-@srinipusuluri-181717?logo=github)](https://github.com/srinipusuluri)
