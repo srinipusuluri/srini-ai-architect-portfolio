@@ -1,6 +1,8 @@
 <div align="center">
 
-# 👋 Hi, I'm Srini Pusuluri
+<img src="assets/portfolio-banner.png" alt="Srini Pusuluri — AI, Salesforce and Agentic Architecture Portfolio" width="100%" />
+
+# Srini Pusuluri
 
 ### Salesforce & AI Architect · Agentic AI · RAG · MCP · Enterprise Transformation
 
@@ -13,8 +15,6 @@
 
 </div>
 
-<img width="648" height="367" alt="image" src="https://github.com/user-attachments/assets/d9e0014a-3dd8-48bc-a6bf-941f93dbf516" />
-
 ---
 
 ## 🚀 About
@@ -22,6 +22,52 @@
 I’m an enterprise technology architect focused on Salesforce, AI-enabled business transformation, and agentic systems. This GitHub portfolio brings together hands-on projects, architecture guides, learning portals, demonstrations, and industry use-case collections.
 
 My work explores how to design, build, integrate, govern, and deploy AI solutions that solve real business problems—not just demos.
+
+## 💼 Professional Experience
+
+### BILL — Senior Staff Salesforce / AI / CRM Transformation Architect
+*January 2022 – Present · Texas, United States*
+
+- Lead Salesforce multi-cloud architecture and CRM transformation across enterprise customer and service operations.
+- Architect Service Cloud, Experience Cloud, Omni-Channel, Knowledge, Entitlements, self-service portals, and AI-assisted support.
+- Drive AI and generative AI integrations, conversational experiences, case summarization, classification, knowledge assistance, and agentic workflow exploration.
+- Lead modernization initiatives including Zendesk-to-Salesforce migration, org consolidation, acquisitions, high-volume data migration, and technical-debt reduction.
+- Design enterprise integrations, governance, security, reliability, and scalable platform patterns.
+
+### Elastic — Senior Salesforce Architect
+*March 2017 – January 2022*
+
+- Led Salesforce architecture across Sales Cloud, Service Cloud, CPQ, subscriptions, contracts, and Experience/partner portals.
+- Supported CPQ reengineering, pricing and discounting, order/subscription management, and ERP/system integrations.
+- Established architecture direction, platform governance, performance optimization, and maintainable CRM engineering practices.
+
+### Elastic — Solutions Architect
+*May 2015 – March 2017*
+
+- Designed and delivered enterprise Salesforce solutions, integrations, and business process automation.
+- Translated business requirements into scalable platform designs and implementation plans.
+
+### Google — Senior Engineer, CRM / Salesforce Enterprise Solutions
+*January 2014 – April 2015*
+
+- Contributed to enterprise CRM and Salesforce solutions supporting sales operations and business workflows.
+- Worked on solution design, automation, integrations, and platform improvements.
+
+### GE — Senior Solution Architect & Senior Technical Project Manager, Sales & Service Cloud
+*July 2012 – December 2013*
+
+- Delivered Salesforce Sales and Service Cloud CRM solutions for enterprise business processes.
+- Supported architecture, implementation planning, customization, integration, and technical delivery.
+
+### Additional enterprise experience
+
+My broader career and project experience also includes enterprise environments and engagements associated with **USAA, AT&T, and IBM**. My work across these programs has centered on enterprise application engineering, CRM transformation, integrations, and architecture.
+
+[View my LinkedIn profile and current experience](https://www.linkedin.com/in/pusulurisrinivasa/)
+
+> Role titles and dates are based on publicly indexed profile/resume details available for this README update. Please verify them against the current LinkedIn Experience section before using this README as formal employment verification.
+
+---
 
 ## 🧭 Explore the Portfolio
 
@@ -69,6 +115,7 @@ A few entry points into the portfolio:
 
 Have an idea, learning resource, or practical AI/CRM use case to discuss?
 
+- [LinkedIn profile](https://www.linkedin.com/in/pusulurisrinivasa/)
 - Explore the repositories: **[github.com/srinipusuluri](https://github.com/srinipusuluri?tab=repositories)**
 - Open an issue in the relevant project for questions or suggestions.
 - Contributions and constructive feedback are welcome where a repository enables them.
