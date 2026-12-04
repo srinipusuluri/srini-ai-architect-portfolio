@@ -132,3 +132,9 @@ Have an idea, learning resource, or practical AI/CRM use case to discuss?
 *Thanks for visiting!*
 
 </div>
+
+---
+
+## 📬 Connect with me
+
+Suggestions, questions or job opportunities? Reach me on LinkedIn: **[Srinivasa Pusuluri](https://www.linkedin.com/in/pusulurisrinivasa/)**
